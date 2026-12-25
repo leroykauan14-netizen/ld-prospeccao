@@ -1,8 +1,8 @@
 {
-  "versao": "1.9.0",
+  "versao": "1.10.0",
   "data": "2026-12-25",
-  "notas": "- Famosos com thumbs fracas: a busca também procura canais grandes de gente conhecida (500 mil inscritos ou mais) cujos vídeos novos fazem poucas views para o tamanho. Com a chave da IA, ela olha as thumbnails e deixa de fora quem já tem thumb boa. Filtro próprio em Leads quentes e ajustes em Configurações > Famosos.\n- Recomeçar a lista (Configurações): quem respondeu vai para Pulado, quem já recebeu e-mail fica guardado para não receber de novo, e o resto sai da lista. Tem também a opção de apagar tudo. O app faz uma cópia de segurança antes e dá para desfazer.",
-  "arquivo": "versoes/LD-Prospeccao-1.9.0.exe",
-  "tamanho": 12730331,
-  "sha256": "2cc4a4410b522634266e9b85a4f6d97225ecba380444786db68b991ae3502e94"
+  "notas": "- Meta de canais por busca (padrão 100): a busca passa por todos os termos até achar a meta, e só para antes se acabarem os termos ou se gastar 9.000 da cota grátis do dia.\n- Ganho mínimo por mês (US$): deixa de fora canais com estimativa de ganho abaixo do valor. Fica em Configurações > Todos os canais.\n- Estatísticas mostra quantos canais a busca achou da meta, quanta cota gastou e por que parou.",
+  "arquivo": "versoes/LD-Prospeccao-1.10.0.exe",
+  "tamanho": 12730474,
+  "sha256": "c0de1bccff70d2118df663d559cebe702eaecf12707e0b91ebe07c4263cf7d15"
 }
