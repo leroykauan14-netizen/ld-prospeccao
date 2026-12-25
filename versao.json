@@ -1,8 +1,8 @@
 {
-  "versao": "1.7.1",
+  "versao": "1.8.0",
   "data": "2026-12-25",
-  "notas": "- Canais que só postam Shorts ficam de fora: a busca exige pelo menos 3 vídeos longos entre os 25 últimos (MIN_LONG_VIDEOS). Os que já estavam na fila e só postam Shorts vão para Pulado quando as thumbnails são atualizadas.\n- As thumbnails mostradas são só de vídeos longos, e o ritmo de postagem conta só vídeos longos.\n- Ao clicar em Buscar mais canais (ou Atualizar thumbnails), o andamento aparece na própria aba Canais e Leads quentes. Antes ele só aparecia na Visão geral, e parecia que nada tinha acontecido.\n- Se não houver termos de busca para o mercado escolhido, a busca avisa em vez de terminar em silêncio.",
-  "arquivo": "versoes/LD-Prospeccao-1.7.1.exe",
-  "tamanho": 12716850,
-  "sha256": "13141aa34d11fd1b9843c00bcd0e264083531270896b43e9bb23c42792ea2bbf"
+  "notas": "- Monetização (estimativa): cada canal mostra quanto fatura por mês só com anúncios, com RPM do nicho e do país, views por mês, média de views, vídeos por semana e vídeos acima do normal.\n- Leads quentes pode ordenar pelo ganho estimado, e Estatísticas mostra a resposta por faixa de ganho.\n- Clicar numa miniatura abre ela em tela cheia, com setas e os botões Abrir vídeo e Abrir canal.\n- A aba Canais foi para dentro de Leads quentes: botões de buscar, escrever e-mails, atualizar thumbnails e exportar, filtro por situação e seleção de vários cards para aprovar ou pular.",
+  "arquivo": "versoes/LD-Prospeccao-1.8.0.exe",
+  "tamanho": 12722105,
+  "sha256": "0d5e7b69dd8932fa6fed59c06cbe3489c5c6e4067e3e09c7596f39b4994c0729"
 }
