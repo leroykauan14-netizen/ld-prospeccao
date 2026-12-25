@@ -3,6 +3,6 @@
   "data": "2026-12-25",
   "notas": "- Nova aba Leads quentes: cada canal ganha uma nota de 0 a 100 (chance de fechar) e aparece com as 3 thumbnails mais recentes e as views de cada uma.\n- Ao abrir um canal: por que ele é um bom lead, dicas de como abordar e o botão Sugerir mensagem, que escreve um e-mail explicando como você trabalha, como pode ajudar e por que quer trabalhar com ele (com a chave da Anthropic, a IA olha as thumbnails e dá uma nota).\n- Nova aba Estatísticas: resposta por nicho, tamanho, país, nota do lead e dia do envio, e por que os canais da última busca ficaram de fora.\n- Busca corrigida: canais que não informam o país não ficam mais de fora, a busca vai para a próxima página quando só acha canais que você já tem, e não trava quando a cota do YouTube acaba.\n- Novo campo em Configurações: Como você trabalha.",
   "arquivo": "versoes/LD-Prospeccao-1.7.0.exe",
-  "tamanho": 12712427,
-  "sha256": "e365bf28953d14059e98dad12fcc3685f533304d41a7cc78d4be08f9f598ff39"
+  "tamanho": 12716066,
+  "sha256": "9009237d4d5f8a7104b7918e1d06272953427c4e52f31894b09362892e53b428"
 }
