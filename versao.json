@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.0",
+  "versao": "1.9.0",
   "data": "2026-12-25",
-  "notas": "- Monetização (estimativa): cada canal mostra quanto fatura por mês só com anúncios, com RPM do nicho e do país, views por mês, média de views, vídeos por semana e vídeos acima do normal.\n- Leads quentes pode ordenar pelo ganho estimado, e Estatísticas mostra a resposta por faixa de ganho.\n- Clicar numa miniatura abre ela em tela cheia, com setas e os botões Abrir vídeo e Abrir canal.\n- A aba Canais foi para dentro de Leads quentes: botões de buscar, escrever e-mails, atualizar thumbnails e exportar, filtro por situação e seleção de vários cards para aprovar ou pular.",
-  "arquivo": "versoes/LD-Prospeccao-1.8.0.exe",
-  "tamanho": 12722105,
-  "sha256": "0d5e7b69dd8932fa6fed59c06cbe3489c5c6e4067e3e09c7596f39b4994c0729"
+  "notas": "- Famosos com thumbs fracas: a busca também procura canais grandes de gente conhecida (500 mil inscritos ou mais) cujos vídeos novos fazem poucas views para o tamanho. Com a chave da IA, ela olha as thumbnails e deixa de fora quem já tem thumb boa. Filtro próprio em Leads quentes e ajustes em Configurações > Famosos.\n- Recomeçar a lista (Configurações): quem respondeu vai para Pulado, quem já recebeu e-mail fica guardado para não receber de novo, e o resto sai da lista. Tem também a opção de apagar tudo. O app faz uma cópia de segurança antes e dá para desfazer.",
+  "arquivo": "versoes/LD-Prospeccao-1.9.0.exe",
+  "tamanho": 12730331,
+  "sha256": "2cc4a4410b522634266e9b85a4f6d97225ecba380444786db68b991ae3502e94"
 }
