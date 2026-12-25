@@ -1,8 +1,8 @@
 {
   "versao": "1.7.1",
   "data": "2026-12-25",
-  "notas": "- Ao clicar em Buscar mais canais (ou Atualizar thumbnails), o andamento aparece na própria aba Canais e Leads quentes, com os canais encontrados e o resumo no final. Antes ele só aparecia na Visão geral, e parecia que nada tinha acontecido.\n- Se não houver termos de busca para o mercado escolhido, a busca avisa em vez de terminar em silêncio.",
+  "notas": "- Canais que só postam Shorts ficam de fora: a busca exige pelo menos 3 vídeos longos entre os 25 últimos (MIN_LONG_VIDEOS). Os que já estavam na fila e só postam Shorts vão para Pulado quando as thumbnails são atualizadas.\n- As thumbnails mostradas são só de vídeos longos, e o ritmo de postagem conta só vídeos longos.\n- Ao clicar em Buscar mais canais (ou Atualizar thumbnails), o andamento aparece na própria aba Canais e Leads quentes. Antes ele só aparecia na Visão geral, e parecia que nada tinha acontecido.\n- Se não houver termos de busca para o mercado escolhido, a busca avisa em vez de terminar em silêncio.",
   "arquivo": "versoes/LD-Prospeccao-1.7.1.exe",
-  "tamanho": 12716379,
-  "sha256": "6a03984c4d74947e944a3571eb46fb36dcb34156051980528aa9a4ce68a2cfb4"
+  "tamanho": 12716850,
+  "sha256": "13141aa34d11fd1b9843c00bcd0e264083531270896b43e9bb23c42792ea2bbf"
 }
